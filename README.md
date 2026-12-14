@@ -32,6 +32,7 @@ martin-utils/
     ├── commands/
     │   ├── image/
     │   │   ├── framethis.js     # /framethis
+    │   │   ├── gif.js           # /gif
     │   │   └── omglook.js       # /omglook
     │   └── misc/
     │       ├── demoralize.js    # /demoralize
@@ -51,6 +52,7 @@ martin-utils/
 |---|---|---|
 | `/framethis image:<file>` | image | Wraps the supplied image in a golden frame (`media/frame.png`), automatically detecting the frame's transparent area |
 | `/omglook image:<file>` | image | Puts the supplied image between two surprised guys (`media/omglook/left.png` and `right.png`) on a white background |
+| `/gif image:<file>` | image | Converts the supplied image to a single-frame GIF, downscaling anything longer than 2048 px on a side |
 | `/demoralize` | misc | Sends a random demoralizing fact from a predefined list |
 | `/gaymetr [user:<user>]` | misc | Joke command: replies with a random "% gay" value for the chosen user (or yourself) |
 | `/stupidlaw` | misc | Sends an embed with a random weird real-world law and its punishment |

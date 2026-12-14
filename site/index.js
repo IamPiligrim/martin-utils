@@ -3,6 +3,7 @@ const REPO_URL = 'https://github.com/IamPiligrim/martin-utils';
 const commands = [
     { name: '/framethis', category: 'image', description: 'Wraps your image in a golden frame.' },
     { name: '/omglook', category: 'image', description: 'Puts your image between two surprised guys.' },
+    { name: '/gif', category: 'image', description: 'Turns your image into a GIF.' },
     { name: '/demoralize', category: 'misc', description: 'Sends a random demoralizing fact.' },
     { name: '/gaymetr', category: 'misc', description: 'Joke command: a random "% gay" value for you or another user.' },
     { name: '/stupidlaw', category: 'misc', description: 'A random weird real-world law and its punishment.' },

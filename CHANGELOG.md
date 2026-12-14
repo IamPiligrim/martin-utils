@@ -7,6 +7,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 ## [Unreleased]
 
 ### Added
+- `/gif` — converts a supplied image to a single-frame GIF.
 - `/stupidlaw` — sends a random weird/dumb real-world law.
 - `/gaymetr` — random-percentage joke command.
 - `/omglook` — places a supplied image between the left/right "omg look" characters on a white background.
